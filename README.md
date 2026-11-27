@@ -1,6 +1,6 @@
-# 👋 Hi, I’m Uchenna Valentine Ukah  
+# Hi, I’m Uchenna Valentine Ukah  
 
-## 🌍 About Me  
+## About Me  
 I’m a **DevSecOps Architect**, on a journey to master Cloud, Security, and Automation while building tools and mentoring African tech talent.  
 
 - ⚙️ Working with **Kubernetes, Docker, Terraform, Jenkins, GitHub Actions, AWS, Azure, GCP...**
